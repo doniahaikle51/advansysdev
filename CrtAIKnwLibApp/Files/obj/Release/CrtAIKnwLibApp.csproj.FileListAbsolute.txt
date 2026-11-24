@@ -1,0 +1,18 @@
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\Bin\CrtAIKnwLibApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\Bin\CrtAIKnwLibApp.pdb
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.csproj.AssemblyReference.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.AssemblyInfoInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.AssemblyInfo.cs
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.csproj.CoreCompileInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\Bin\CrtAIKnwLibApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\Bin\CrtAIKnwLibApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.csproj.AssemblyReference.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.AssemblyInfoInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.AssemblyInfo.cs
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.csproj.CoreCompileInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIKnwLibApp\Files\obj\Release\CrtAIKnwLibApp.pdb

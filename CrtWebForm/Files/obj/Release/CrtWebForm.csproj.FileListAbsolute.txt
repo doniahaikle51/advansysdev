@@ -1,0 +1,18 @@
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\Bin\CrtWebForm.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\Bin\CrtWebForm.pdb
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.csproj.AssemblyReference.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.AssemblyInfoInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.AssemblyInfo.cs
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.csproj.CoreCompileInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\Bin\CrtWebForm.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\Bin\CrtWebForm.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.csproj.AssemblyReference.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.AssemblyInfoInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.AssemblyInfo.cs
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.csproj.CoreCompileInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtWebForm\Files\obj\Release\CrtWebForm.pdb

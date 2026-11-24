@@ -1,0 +1,22 @@
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\Bin\CrtAIAgenticBridgeApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\Bin\CrtAIAgenticBridgeApp.pdb
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\Bin\Newtonsoft.Json.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.csproj.AssemblyReference.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.AssemblyInfoInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.AssemblyInfo.cs
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.csproj.CoreCompileInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAge.6D0DDAEB.Up2Date
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\Bin\CrtAIAgenticBridgeApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\Bin\CrtAIAgenticBridgeApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\Bin\Newtonsoft.Json.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.csproj.AssemblyReference.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.AssemblyInfoInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.AssemblyInfo.cs
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.csproj.CoreCompileInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAge.6D0DDAEB.Up2Date
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAIAgenticBridgeApp\Files\obj\Release\CrtAIAgenticBridgeApp.pdb

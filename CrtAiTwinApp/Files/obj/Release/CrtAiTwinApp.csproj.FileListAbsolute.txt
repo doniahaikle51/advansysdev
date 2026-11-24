@@ -1,0 +1,24 @@
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\CrtAiTwinApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\CrtAiTwinApp.pdb
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\ATF.Repository.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\ErrorOr.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.csproj.AssemblyReference.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.AssemblyInfoInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.AssemblyInfo.cs
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.csproj.CoreCompileInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwi.030E2D19.Up2Date
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\CrtAiTwinApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\CrtAiTwinApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\ATF.Repository.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\Bin\ErrorOr.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.csproj.AssemblyReference.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.AssemblyInfoInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.AssemblyInfo.cs
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.csproj.CoreCompileInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwi.030E2D19.Up2Date
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtAiTwinApp\Files\obj\Release\CrtAiTwinApp.pdb

@@ -1,0 +1,22 @@
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\Bin\CrtMCPPublishingApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\Bin\CrtMCPPublishingApp.pdb
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\Bin\Newtonsoft.Json.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.csproj.AssemblyReference.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.AssemblyInfoInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.AssemblyInfo.cs
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.csproj.CoreCompileInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPu.02A51865.Up2Date
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\Bin\CrtMCPPublishingApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\Bin\CrtMCPPublishingApp.pdb
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\Bin\Newtonsoft.Json.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.csproj.AssemblyReference.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.AssemblyInfoInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.AssemblyInfo.cs
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.csproj.CoreCompileInputs.cache
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPu.02A51865.Up2Date
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.dll
+C:\Creatio projects\DEV\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtMCPPublishingApp\Files\obj\Release\CrtMCPPublishingApp.pdb
